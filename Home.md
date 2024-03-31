@@ -1,61 +1,42 @@
-# Automations vs scripts vs Automation scripts
+# `Meet Cleanie And Quickie`
 
-1. **`Automation`:**
-    - **Definition:** Automation is the use of technology, software, or systems to perform tasks or processes without human intervention. The goal is to increase efficiency, reduce manual effort, and minimize errors by allowing machines to handle repetitive or routine activities.
-2. **`Script`:**
-    - **Definition:** A script is a set of instructions written in a scripting or programming language that is executed by a computer. Scripts are used to automate tasks, perform calculations, manipulate data, or carry out specific operations. They can be short and simple or long and complex, depending on the task at hand.
-        
-        <aside>
-        💡 Have you heard about `batch script`? what is the difference with `python script`?
-        
-        # `Batch Script` vs `Python Script`
-        
-        1. **Scripting Language:**
-            - **Batch Scripts:** Batch scripts are typically written using the Windows Batch Scripting language, which is a simple scripting language integrated into the Windows operating system. Batch files have the extension ".bat" or ".cmd."
-            - **Python Automation Scripts:** Python is a general-purpose programming language widely used for automation. Python scripts are more versatile and can be used across different platforms (Windows, Linux, macOS).
-        2. **Platform Compatibility:**
-            - **Batch Scripts:** Primarily designed for Windows systems. While some commands may work on other platforms with the help of compatibility layers (like Cygwin), batch scripts are not inherently cross-platform.
-            - **Python Automation Scripts:** Python is inherently cross-platform. Python scripts can be run on Windows, Linux, macOS, and other operating systems without modification, making them more versatile in heterogeneous environments.
-        3. **Syntax and Capabilities:**
-            - **Batch Scripts:** Limited in terms of syntax and capabilities. Batch scripting is suitable for basic file manipulation, executing commands, and simple logic.
-            - **Python Automation Scripts:** Python offers a more extensive set of libraries and modules, making it suitable for a wide range of automation tasks. Python has a clean and readable syntax, which makes it easier to learn and maintain.
-        4. **Community and Ecosystem:**
-            - **Batch Scripts:** The Windows Batch Scripting community is smaller compared to the Python community. There are fewer third-party libraries and resources available for batch scripting.
-            - **Python Automation Scripts:** Python has a large and active community, providing extensive documentation, libraries (such as **`os`**, **`shutil`**, **`subprocess`**), and frameworks (like Selenium, Requests) for various automation tasks.
-        5. **Learning Curve:**
-            - **Batch Scripts:** Generally easier to learn for simple tasks due to its straightforward syntax.
-            - **Python Automation Scripts:** May have a steeper learning curve for beginners, but it offers more flexibility and scalability as your automation needs become more complex.
-        
-        In summary, while batch scripts are suitable for basic automation tasks on Windows, Python automation scripts offer a more powerful and cross-platform solution with a broader range of capabilities and community support. Python is often preferred for automation due to its readability, versatility, and extensive ecosystem.
-        
-        </aside>
-        
-3. **`Automation Script`:**
-    - **Definition:** An automation script is a script specifically designed to automate a particular task or set of tasks. It combines the principles of automation and scripting to streamline processes. Automation scripts are written to perform actions automatically, following a predefined sequence of steps.
-        
-        <aside>
-        💡 Components of automation scripts
-        
-        For a script to run, you specify the following components:
-        
-        - A launch point that defines the context for the script to run
-        - Variables and corresponding binding values
-        - Source code written in a supported scripting language
-        
-        **`Launch point`**
-        
-        A launch point defines the execution context for a script, for example when a business object is updated or a value is entered into a field. Five types of launch point are supported and the Automation Scripts application provides a separate wizard application for creating each type of launch point.
-        
-        **`Variables and binding values`**
-        
-        You can specify the variables that determine how information is passed into or received from a script in the wizard applications. Variables are not mandatory, but when you use variables it simplifies the amount of code to be written and is easier to reuse the code.
-        
-        **`Source code`**
-        
-        You can write source code in an external application and import it into the Automation Scripts application. Alternatively, you can enter code directly into the **Source Code** field in the wizard applications. The source code must be written in the languages that are supported by the following script engines:
-        • Mozilla Rhino, version 1.6 release 2
-        • Jython, version 2.5.2
-        
-        for full context read here: https://www.ibm.com/docs/en/maximo-for-utilities/7.6.0?topic=SSLLAM_7.6.0/com.ibm.mbs.doc/autoscript/c_automation_scripts.htm
-        
-        </aside>
+- `"Cleanie"` is a `bat. file` that cleans your computer’s unnecessary files if executed.
+- `"Quickie"` is also a `bat. file` but opens up your Chrome web page with your necessary sites. making you work-ready and boosting your productivity.
+
+# `Why make this?`
+
+- Working is a hobby of mine but I also have leisure to play games. that’s when I need to clean and delete the trash from `temp`, `%temp%`, and `prefetch`, and then delete it again from the `recycle bin`. — which is a hassle so I made `"Cleanie"`.
+- Whether I go to class or learn from home, I have to open up and log in again to certain sites for my needed tools which is quite a hassle especially when going to school! —so I made `"Quickie"`
+
+I reckon it would be best to leave repetitive tasks to automation to be able to do more important things, save time, and be productive. 
+
+---
+
+# `Why are there many files?`
+
+> Indeed. it is separated  in to 2 folders named `bat.scripts` and `pow.scripts.`
+> 
+
+`bat scripts` is for automating only within your local computer. —but `powershell scripts` is more powerful than bat scripting. we can interact with web with it.
+
+<aside>
+📌 want to know more?
+
+1. `Batch scripts (**.bat** files)` —are indeed primarily used for automating tasks on your local computer within the Windows command-line environment. They're suitable for basic scripting tasks and system administration on Windows.
+2. **`PowerShell scripts`** —PowerShell is more powerful than batch scripting and offers more capabilities, including interacting with web services, managing Windows components, and handling more complex tasks. PowerShell scripts (**`.ps1`** files) can interact with web services, perform remote management tasks, and integrate with other Microsoft technologies.
+</aside>
+
+**So, to clarify:**
+
+- Batch scripts are limited in their capabilities compared to PowerShell.
+- PowerShell scripts are indeed more powerful and versatile, and they can interact with web services among other things.
+- PowerShell is designed to replace and enhance the functionality of older command-line interfaces like batch scripting in the Windows ecosystem.
+
+## `It Depends on you`
+
+- **`Choose Batch scripts`** —If you need to perform simple, local automation tasks on Windows, such as file manipulation, basic system administration, or running a series of commands sequentially, batch scripts can be effective and straightforward.
+- **`PowerShell scripts`** —If your tasks involve more complex operations, such as interacting with web services, managing system configurations, handling advanced data processing, or performing remote administration tasks, PowerShell provides a more powerful and flexible scripting environment.
+
+---
+
+## More to be followed…
