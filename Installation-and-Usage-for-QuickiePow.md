@@ -42,18 +42,18 @@
 ---
 
 1. download the package
-2. set up selenium folder from the package, put it to `C: drive` 
-    - copy the path and paste it to source file `quickiePow.ps1`
+2. set up the selenium folder from the package, and then put it to `C: drive` 
+    - copy the path and paste it to the source file `quickiePow.ps1`
     
     ![seleniumCpath](https://github.com/Jubibani/Quickie-Automation/assets/125711731/4be6cc20-f74c-49be-840b-307d6905ea21)
 
-    *copy its `path file*
+    *copy its `path` file*
     
     
     ![seleniumtoscriptpath](https://github.com/Jubibani/Quickie-Automation/assets/125711731/cbba2996-e6ed-4f28-9758-d2f51e2c7bab)
 
     
-    *and then paste it to `quickiePow.ps1` selenium path variable path.*
+    *and then paste it to `quickiePow.ps1` selenium variable path.*
     
     ![seleniumpathscriptidentify](https://github.com/Jubibani/Quickie-Automation/assets/125711731/66ca2dcb-df74-4785-8401-86affcb76f29)
 
@@ -81,7 +81,7 @@
     </aside>
     
 
-now fix those files to your local path files. change these path to your path.
+now fix those files to your local path files. change these paths to your path.
 
 ### from `quickiePass.ps1`
 ![fromquickieps1](https://github.com/Jubibani/Quickie-Automation/assets/125711731/26788749-5aa9-4cb1-bcfd-c583b284cb4b)
@@ -149,6 +149,6 @@ objShell.Run "powershell.exe -WindowStyle Hidden -ExecutionPolicy Bypass -File "
 you should be able to run it now…
 
 <aside>
-☝ my contact is in my github profile perhaps you need help
+☝ my contact is in my Github profile perhaps you need help
 
 </aside>
