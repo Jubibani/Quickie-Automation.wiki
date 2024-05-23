@@ -3,6 +3,7 @@ for Quickie Automation to work, we need to install these:
 * Python
 * SeleniumBase Framework
 * Pandas module
+* cryptography
 
 How to Install the Requirements:
 
@@ -27,6 +28,12 @@ or
 or
 `pip install --user pandas`
 
+## cryptography module
+`pip install cryptography`
+or
+`pip install --user cryptography`
+
+This is used for securing sensitive data when logging in and registering into your account with Quickie Automation. we don't want others to see it and take advantage of it. 
 # Setting up Quickie Automation
 ## We can do it in two ways
 * git clone the Quickie Automation to `C:` drive
