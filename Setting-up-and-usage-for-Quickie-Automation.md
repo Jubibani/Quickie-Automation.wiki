@@ -1,5 +1,12 @@
 # Creating A shortcut
 I assume you have already read the Installation Page for Quickie Automation. Next up is setting it up for streamlined usage.
+
+## Methods
+Actually we can run quickie in two ways:
+* Running the executable file from the dist folder
+* using the powershell script file 
+
+## Method 1: Using the Powershell script file
 * Navigate to your `C:` drive where you placed the directory for Quickie Automation.
 ![image](https://github.com/Jubibani/Quickie-Automation/assets/125711731/09fb3a77-5727-4de6-80b7-8afc8e4406ba)
 
@@ -35,7 +42,7 @@ Oh I know, it's so unprofessional but bear with it you nerd.
 * just add -windowstyle hidden within the command
 * example: `powershell.exe -windowstyle hidden -ExecutionPolicy Bypass -File "C:\path\to\your\script.ps1"`
 
-
+## Method 2: Running the executable file from the dist folder
 Another way to do it is just locate the executable file of user_login_or_register.py inside the `dist` folder inside `Quickie Automation` directory.
 * send to to Desktop
 * then rename it to `Quickie`
