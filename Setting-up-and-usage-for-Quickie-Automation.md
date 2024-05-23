@@ -31,6 +31,10 @@ Oh I know, it's so unprofessional but bear with it you nerd.
 > * For example:
 > `powershell.exe -ExecutionPolicy Bypass -File C:\Quickie-Automation\pow.scripts\QuickiePow\user_login_or_register.ps1`
 
+## Hiding the Command prompt from the running script
+* just add -windowstyle hidden within the command
+* example: `powershell.exe -windowstyle hidden -ExecutionPolicy Bypass -File "C:\path\to\your\script.ps1"`
+
 
 Another way to do it is just locate the executable file of user_login_or_register.py inside the `dist` folder inside `Quickie Automation` directory.
 * send to to Desktop
