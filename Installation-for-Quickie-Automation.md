@@ -4,6 +4,7 @@ for Quickie Automation to work, we need to install these:
 * SeleniumBase Framework
 * Pandas module
 * cryptography
+* bcrypt
 
 How to Install the Requirements:
 
@@ -17,6 +18,13 @@ install it from Microsoft;
 ![image](https://github.com/Jubibani/Quickie-Automation/assets/125711731/ea5d6ad2-4084-49b0-9255-1e5d3d319d56)
 
 microsoft python download: https://apps.microsoft.com/detail/9pjpw5ldxlz5?hl=en-us&gl=PH
+
+## Automatic Install required module Packages
+* find a ps1 file named as install_package, then run as administrator.
+![image](https://github.com/Jubibani/Quickie-Automation/assets/125711731/cbb735a4-4108-40a7-8e70-9ea85d24c2c7)
+
+
+Or do it manually, install these:
 
 ##   SeleniumBase Framework
 `pip install seleniumbase`
@@ -32,6 +40,11 @@ or
 `pip install cryptography`
 or
 `pip install --user cryptography`
+
+## bcrypt module
+`pip install bcrypt`
+or
+`pip install --user bcrypt`
 
 This is used for securing sensitive data when logging in and registering into your account with Quickie Automation. we don't want others to see it and take advantage of it. 
 # Setting up Quickie Automation
